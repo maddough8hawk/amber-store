@@ -1,2 +1,5 @@
 # amber-store
-Lightweight Dart utilities and helpers (amber-store)
+
+Lightweight `Dart` utilities maintained by @maddough8hawk.
+
+- Focus: Backend glue for design teams.
